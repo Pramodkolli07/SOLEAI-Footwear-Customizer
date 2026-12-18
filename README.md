@@ -31,7 +31,7 @@ SOLEAI is an interactive footwear customization web application combining 3D vis
 5. Download Git LFS files using: git lfs pull
 6. Start the application using: python app.py
 
-Open http://127.0.0.1:5000 in your browser.
+Open http://127.0.0.1:5000 ( https://soleai-footwear-customizer.onrender.com )in your browser.
 
 ## Application Routes
 - / : Homepage
